@@ -1,0 +1,6 @@
+[skill]
+  skill_package = "excel-phone-deduplication.skill"
+  name = "excel-phone-deduplication"
+  description = "对Excel文件中的指定列进行去重，保留首条或末条记录；当用户需要去除重复的电话号码、客户ID或其他唯一标识时使用"
+  project_name = "号码去重技能"
+  project_description = "Excel电话号码去重工具"
